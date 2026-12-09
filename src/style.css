@@ -1,1 +1,87 @@
 /* add styles here */
+@font-face {
+  font-family: Avenir;
+  src: url(fonts/Avenir-Book.ttf);
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url(fonts/Avenir-Heavy.ttf);
+  font-weight: 900;
+  font-style: normal;
+}
+
+body {
+  margin: 0 8px;
+  font-weight: 300;
+}
+
+.search {
+  display: flex;
+  flex-direction: column;
+}
+
+.search__input {
+  background-image: url(images/Search.svg);
+  background-repeat: no-repeat;
+  border-radius: 3px;
+  border: 1px solid #e1e7ed;
+  outline: none;
+  background-color: #fff;
+  font-family: Avenir, sans-serif;
+  font-weight: 900;
+  font-size: 16px;
+  color: rgba(61, 78, 97, 1);
+  box-sizing: border-box;
+}
+
+.page {
+  padding-top: 20px;
+}
+
+.search__input--big {
+  margin-bottom: 20px;
+  height: 70px;
+  padding-left: 62px;
+  background-position: 25px 24px;
+  background-size: 19px;
+}
+
+.search__input--big:hover {
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.search__input--big:focus {
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  background-color: #f6f6f7;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.search__input::placeholder {
+  color: rgba(61, 78, 97, 1);
+  font-weight: 300;
+}
+
+.search__input--big:focus::placeholder {
+  text-shadow: none;
+}
+
+.search__input--small {
+  height: 42px;
+  padding-left: 33px;
+  background-position: 13px 15px;
+  font-size: 14px;
+  background-size: 11px;
+}
+
+.search__input--small:focus {
+  background-color: #f6f6f7;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.search__input--small:hover {
+  background-color: #f6f6f7;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}

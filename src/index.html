@@ -17,16 +17,40 @@
     />
   </head>
   <body>
-    <input
-      type="text"
-      data-qa="keypress"
-      placeholder="Try “Los Angeles“"
-    />
+    <div class="page">
+      <form
+        class="search search--big"
+        action="#"
+        method="get"
+        data-qa="big"
+      >
+        <!-- prettier-ignore -->
+        <input
+          class="search__input search__input--big"
+          autocomplete="off"
+          name="city"
+          type="text"
+          data-qa="keypress"
+          placeholder="Try &quot;Los Angeles&quot;"
+        />
+      </form>
 
-    <input
-      type="text"
-      data-qa="hover"
-      placeholder="Try “Los Angeles“"
-    />
+      <form
+        class="search search--small"
+        action="#"
+        method="get"
+        data-qa="small"
+      >
+        <!-- prettier-ignore -->
+        <input
+          class="search__input search__input--small"
+          autocomplete="off"
+          name="city"
+          type="text"
+          data-qa="hover"
+          placeholder="Try &quot;Los Angeles&quot;"
+        />
+      </form>
+    </div>
   </body>
 </html>

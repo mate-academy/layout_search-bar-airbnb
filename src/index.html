@@ -17,16 +17,27 @@
     />
   </head>
   <body>
-    <input
-      type="text"
-      data-qa="keypress"
-      placeholder="Try “Los Angeles“"
-    />
+    <div
+      class="field field--bigger"
+      data-qa="big"
+    >
+      <input
+        type="text"
+        data-qa="keypress"
+        placeholder="Try “Los Angeles“"
+        class="field__input field--bigger__input"
+      />
+    </div>
 
-    <input
-      type="text"
-      data-qa="hover"
-      placeholder="Try “Los Angeles“"
-    />
+    <div
+      class="field field--smaller"
+      data-qa="small"
+    >
+      <input
+        type="text"
+        placeholder="Try “Los Angeles“"
+        class="field__input field--smaller__input"
+      />
+    </div>
   </body>
 </html>

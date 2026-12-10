@@ -1,1 +1,87 @@
-/* add styles here */
+@font-face {
+  font-family: Avenir;
+  src: url(fonts/Avenir-Book.ttf);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url(fonts/Avenir-Heavy.ttf);
+  font-weight: 900;
+}
+
+html {
+  font-family: Avenir, sans-serif;
+  font-weight: 300;
+  margin: 0;
+}
+
+.input-search {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  border: 1px solid #e1e7ed;
+  border-radius: 4px;
+  padding-left: 62px;
+  transition: box-shadow 0.3s;
+  box-shadow: 0 1px 8px 0 #3d4e6133;
+}
+
+.input-search::placeholder {
+  color: #3d4e61;
+}
+
+.input-big {
+  height: 70px;
+  font-size: 16px;
+}
+
+.input-small {
+  height: 42px;
+  font-size: 14px;
+}
+
+.form-search {
+  margin: 20px 0;
+}
+
+.icon {
+  display: block;
+  background-image: url(images/Search.svg);
+  background-repeat: no-repeat;
+}
+
+.icon--big {
+  background-position:
+    26px,
+    0 0;
+  background-size:
+    19px 19px,
+    100% 100%;
+  padding-left: 62px;
+}
+
+.icon--small {
+  background-position:
+    15px,
+    0 0;
+  background-size:
+    11px 11px,
+    100% 100%;
+  padding-left: 33px;
+}
+
+.input-search:hover {
+  box-shadow: 0 4px 4px #3d4e6133;
+  text-shadow: none;
+}
+
+.input-search:focus {
+  outline: none;
+  box-shadow: 0 4px 4px 0 #00000040;
+  font-weight: 900;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  background-image: url(images/Search.svg),
+    linear-gradient(to bottom, #fff, #f6f6f7);
+}

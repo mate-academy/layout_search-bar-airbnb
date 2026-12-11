@@ -1,1 +1,100 @@
 /* add styles here */
+@font-face {
+  font-family: Avenir;
+  font-weight: 300;
+  src: url(./fonts/Avenir-Book.ttf);
+}
+
+@font-face {
+  font-family: Avenir;
+  font-weight: 900;
+  src: url(./fonts/Avenir-Heavy.ttf);
+}
+
+body,
+.field,
+.field__input {
+  box-sizing: border-box;
+}
+
+body {
+  margin-top: 20px;
+  margin-right: 8px;
+  margin-left: 8px;
+  font-family: Avenir, sans-serif;
+  font-weight: 300;
+}
+
+.field {
+  position: relative;
+}
+
+.field::before {
+  background-image: url("../images/Search.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  content: '';
+
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.field--bigger::before {
+  left: 26px;
+
+  width: 19px;
+  height: 19px;
+}
+
+.field--smaller::before {
+  left: 13px;
+
+  width: 11px;
+  height: 11px;
+}
+
+.field__input {
+  font-family: Avenir, sans-serif;
+  font-weight: 300;
+  color: rgba(61, 78, 97, 1);
+
+  background: #fff;
+  border: 1px solid #e1e7ed;
+  border-radius: 4px;
+
+  display: block;
+  width: 100%;
+
+  box-shadow: 0 1px 8px 0 rgba(61, 78, 97, 0.1);
+  transition:
+    box-shadow 0.3s linear,
+    background 0.3s linear;
+}
+
+.field__input--bigger {
+  font-size: 16px;
+
+  min-height: 70px;
+  margin-bottom: 20px;
+  padding-left: 62px;
+}
+
+.field__input--smaller {
+  font-size: 14px;
+
+  min-height: 42px;
+  padding-left: 33px;
+}
+
+.field__input:hover {
+  box-shadow: 0 3px 8px 0 rgba(61, 78, 97, 0.2);
+}
+
+.field__input:focus {
+  outline: none;
+  font-weight: 900;
+  background: linear-gradient(180deg, #fff 0%, #f6f6f7 100%);
+}

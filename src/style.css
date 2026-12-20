@@ -1,1 +1,117 @@
-/* add styles here */
+@font-face {
+  font-family: Avenir;
+  src: url('./fonts/Avenir-Book.ttf');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Avenir;
+  src: url('./fonts/Avenir-Heavy.ttf');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --text-color: #3d4e61;
+  --color-border: #e1e7ed;
+  --color-focus: #f6f6f7;
+
+  font-family: Avenir, sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: var(--text-color);
+}
+
+.page_content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0;
+  margin-top: 0;
+}
+
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.search-bar--big {
+  margin-top: 20px;
+}
+
+.search-bar__input {
+  margin: 0;
+  width: 100%;
+  font-weight: 300;
+  background-color: #fff;
+  border-radius: 3px;
+  border: 1px solid var(--color-border);
+  box-sizing: border-box;
+  box-shadow: 0 1px 8px 0 rgba(61, 78, 97, 0.1);
+  background-image: url('./images/Search.svg');
+  background-repeat: no-repeat;
+  font-family: Avenir, Arial, sans-serif;
+  outline: none;
+}
+
+.search-bar__input--big {
+  height: 70px;
+  padding-left: 62px;
+  background-position: 26px center;
+  background-size: 19px 19px;
+  font-size: 16px;
+}
+
+.search-bar__input--small {
+  height: 42px;
+  padding-left: 33px;
+  box-sizing: border-box;
+  background-position: 13px center;
+  background-size: 11px 11px;
+  font-size: 14px;
+}
+
+.search-bar--big .search-bar__input {
+  height: 70px;
+  padding-left: 62px;
+  background-position: 26px center;
+  background-size: 19px 19px;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.search-bar--small .search-bar__input {
+  height: 42px;
+  padding-left: 33px;
+  background-position: 13px center;
+  background-size: 11px 11px;
+  font-size: 14px;
+  line-height: 19px;
+}
+
+.search-bar--big .search-bar__input:focus {
+  background-color: var(--color-focus);
+  background-position: 26px center;
+  background-size: 19px 19px;
+}
+
+.search-bar--small .search-bar__input:focus {
+  background-color: var(--color-focus);
+  background-position: 13px center;
+  background-size: 11px 11px;
+}
+
+.search-bar .search-bar__input:hover {
+  box-shadow: 0 3px 8px 0 rgba(61, 78, 97, 0.2);
+}
+
+.search-bar__input::placeholder {
+  color: var(--text-color);
+}

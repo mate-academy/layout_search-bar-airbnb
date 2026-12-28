@@ -1,19 +1,19 @@
 @font-face {
   font-family: Avenir;
   font-weight: 300;
-  src: url("./fonts/AvenirLTStd-Light.otf") format("opentype");
+  src: url("./fonts/Avenir.ttc");
 }
 
 @font-face {
   font-family: Avenir;
   font-weight: 400;
-  src: url("./fonts/AvenirLTStd-Book.otf") format("opentype");
+  src: url("./fonts/Avenir-Book.ttf") format("truetype");
 }
 
 @font-face {
   font-family: Avenir;
   font-weight: 700;
-  src: url("./fonts/AvenirLTStd-Heavy.otf") format("opentype");
+  src: url("./fonts/Avenir-Heavy.ttf") format("truetype");
 }
 
 body {
@@ -55,18 +55,25 @@ form[data-qa="big"] {
   box-shadow: 0 3px 12px rgb(61 78 97 / 20%);
 }
 
+.search-bar:focus {
+  font-weight: 700;
+  background-image:
+    url("./images/Search.svg"),
+    linear-gradient(180deg, #fff, #f6f6f6);
+}
+
 .search-bar--big {
   height: 70px;
-  padding: 0 24px 0 64px;
-  font-size: 19px;
-  background-position: 24px center;
-  background-size: 24px;
+  padding: 0 24px 0 62px;
+  font-size: 16px;
+  background-position: 25px center, 0 0;
+  background-size: 19px, 100% 100%;
 }
 
 .search-bar--small {
   height: 42px;
-  padding: 0 16px 0 40px;
+  padding: 0 12px 0 33px;
   font-size: 14px;
-  background-position: 16px center;
-  background-size: 16px;
+  background-position: 12px center, 0 0;
+  background-size: 11px, 100% 100%;
 }

@@ -1,49 +1,53 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="utf-8">
-    <!-- Disable Cache -->
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-
-    <title>BackstopJS Report</title>
-
-    <style>
-      @font-face {
-          font-family: 'latoregular';
-          src: url('./assets/fonts/lato-regular-webfont.woff2') format('woff2'),
-              url('./assets/fonts/lato-regular-webfont.woff') format('woff');
-          font-weight: 400;
-          font-style: normal;
-      }
-      @font-face {
-          font-family: 'latobold';
-          src: url('./assets/fonts/lato-bold-webfont.woff2') format('woff2'),
-              url('./assets/fonts/lato-bold-webfont.woff') format('woff');
-          font-weight: 700;
-          font-style: normal;
-      }
-
-      .ReactModal__Body--open {
-          overflow: hidden;
-      }
-      .ReactModal__Body--open .header {
-        display: none;
-      }
-
-    </style>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0"
+    />
+    <meta
+      http-equiv="X-UA-Compatible"
+      content="ie=edge"
+    />
+    <title>Search bar for Airbnb</title>
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
   </head>
-  <body style="background-color: #E2E7EA">
-    <div id="root">
+  <body>
+    <form
+      class="search-form search-form--big"
+      data-qa="big"
+      action="#"
+      method="get"
+    >
+      <label class="search-form__label">
+        <input
+          class="search-form__input search-form__input--big"
+          type="text"
+          name="search-big"
+          data-qa="keypress"
+          placeholder="Try Los Angeles"
+        />
+      </label>
+    </form>
 
-    </div>
-    <script>
-      function report (report) { // eslint-disable-line no-unused-vars
-        window.tests = report;
-      }
-    </script>
-    <script src="config.js"></script>
-    <script src="index_bundle.js"></script>
+    <form
+      class="search-form search-form--small"
+      data-qa="small"
+      action="#"
+      method="get"
+    >
+      <label class="search-form__label">
+        <input
+          class="search-form__input search-form__input--small"
+          type="text"
+          name="search-small"
+          placeholder="Try Los Angeles"
+        />
+      </label>
+    </form>
   </body>
 </html>

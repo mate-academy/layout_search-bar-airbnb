@@ -1,7 +1,7 @@
 @font-face {
   font-family: Avenir;
   font-weight: 300;
-  src: url("./fonts/Avenir.ttc");
+  src: url("./fonts/Avenir.ttc") format("truetype-collection");
 }
 
 @font-face {
@@ -57,23 +57,102 @@ form[data-qa="big"] {
 
 .search-bar:focus {
   font-weight: 700;
-  background-image:
-    url("./images/Search.svg"),
-    linear-gradient(180deg, #fff, #f6f6f6);
 }
 
 .search-bar--big {
   height: 70px;
   padding: 0 24px 0 62px;
   font-size: 16px;
-  background-position: 25px center, 0 0;
-  background-size: 19px, 100% 100%;
+  background-position: 25px center;
+  background-size: 19px;
 }
 
 .search-bar--small {
   height: 42px;
-  padding: 0 12px 0 33px;
+  padding: 0 16px 0 33px;
   font-size: 14px;
+  background-position: 12px center;
+  background-size: 11px;
+}
+
+.search-bar--big:focus {
+  background-image:
+    url("./images/Search.svg"),
+    linear-gradient(180deg, #fff, #f6f6f6);
+  background-position: 25px center, 0 0;
+  background-size: 19px, 100% 100%;
+}
+
+.search-bar--small:focus {
+  background-image:
+    url("./images/Search.svg"),
+    linear-gradient(180deg, #fff, #f6f6f6);
   background-position: 12px center, 0 0;
   background-size: 11px, 100% 100%;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
